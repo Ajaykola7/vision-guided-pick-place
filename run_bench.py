@@ -74,7 +74,7 @@ def figure(path):
     ax[2].set_ylim(0, ax[2].get_ylim()[1] * 1.25)
     ax[2].legend(frameon=False, loc="upper right")
     fig.tight_layout()
-    fig.savefig(path, dpi=110)
+    fig.savefig(path, dpi=110, metadata={"Software": None})
 
 
 def main():
